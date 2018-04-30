@@ -1,0 +1,5 @@
+Welcome to the KOS-OS wiki!
+In this section we will notate how the system installs itself it utilizes the LOG command within kOS to install the operating system, although it doesn't automaticaly update, you can check here every once in a while to see whether an update package has been released, I will include that code in Version 1.7 (you will have to re-install the entire OS to update to 0.1.7 (Beta))
+the installer has 3 sections which are as follows:
+
+Section 1: System definitions this file basically tells kOS-OS what files are what and how to handle them, if they are _installer it will run it and expect a notation at the bottom defining what it is and where it is for that File Viewer can accsess the code within and enable the user to run the code although experimental, the idea is simple yet complex  
